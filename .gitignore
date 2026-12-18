@@ -1,0 +1,14 @@
+# Visual Studio 缓存
+.vs/
+
+# 编译生成的文件
+*.exe
+*.obj
+*.o
+*.pdb
+
+# 构建目录
+Debug/
+Release/
+x64/
+build/
